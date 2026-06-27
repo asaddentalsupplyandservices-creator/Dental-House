@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dental House | Best Dentist in Lahore · Johar Town · Skin Laser Clinic</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink:      #111827;
+  --ink-soft: #374151;
+  --teal:     #00C5A8;
+  --teal-dk:  #009E87;
+  --teal-lt:  #E6FAF7;
+  --ivory:    #FFF8F0;
+  --smoke:    #F3F6F9;
+  --line:     #E5EAF0;
+  --white:    #FFFFFF;
+  --gold:     #F59E0B;
+  --red:      #EF4444;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: 'DM Sans', sans-serif; color: var(--ink); background: var(--white); overflow-x: hidden; }
+
+/* ── ANNOUNCEMENT BAR ── */
+.topbar {
+  background: var(--teal);
+  color: var(--white);
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.55rem 1rem;
+  letter-spacing: 0.04em;
+}
+.topbar a { color: var(--white); font-weight: 700; text-decoration: underline; }
+
+/* ── NAV ── */
+nav {
+  position: sticky; top: 0; z-index: 200;
+  background: rgba(255,255,255,0.96);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 5%;
+  height: 68px;
+}
+.nav-brand {
+  display: flex; align-items: center; gap: 0.65rem;
+  text-decoration: none;
+}
+.nav-brand-mark {
+  width: 36px; height: 36px;
+  background: var(--ink);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.nav-brand-mark svg { width: 20px; height: 20px; }
+.nav-brand-text {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.15rem;
+  color: var(--ink);
+  line-height: 1;
+}
+.nav-brand-text span {
+  display: block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.62rem;
+  font-weight: 500;
+  color: var(--teal-dk);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+.nav-links {
+  display: flex; align-items: center; gap: 2rem; list-style: none;
+}
+.nav-links a {
+  font-size: 0.87rem; font-weight: 500;
+  color: var(--ink-soft); text-decoration: none;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--teal-dk); }
+.nav-right { display: flex; align-items: center; gap: 0.8rem; }
+.nav-call {
+  display: flex; align-items: center; gap: 0.4rem;
+  font-size: 0.85rem; font-weight: 600; color: var(--ink);
+  text-decoration: none;
+}
+.nav-call:hover { color: var(--teal-dk); }
+.btn-book {
+  background: var(--teal);
+  color: var(--white);
+  padding: 0.55rem 1.35rem;
+  border-radius: 6px;
+  font-size: 0.85rem; font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+  white-space: nowrap;
+}
+.btn-book:hover { background: var(--teal-dk); transform: translateY(-1px); }
+
+/* ── HERO ── */
+.hero {
+  min-height: 92vh;
+  background: var(--smoke);
+  display: grid;
+  grid-template-columns: 55% 45%;
+  align-items: stretch;
+  overflow: hidden;
+}
+.hero-left {
+  padding: 6rem 5% 5rem 6%;
+  display: flex; flex-direction: column; justify-content: center;
+}
+.hero-pill {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: var(--teal-lt);
+  color: var(--teal-dk);
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border-radius: 100px;
+  padding: 0.4rem 0.9rem;
+  margin-bottom: 1.6rem;
+  width: fit-content;
+}
+.hero-pill::before { content: '●'; font-size: 0.5rem; color: var(--teal); }
+.hero-h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(2.8rem, 5vw, 4.4rem);
+  line-height: 1.06;
+  color: var(--ink);
+  margin-bottom: 1.5rem;
+  max-width: 600px;
+}
+.hero-h1 em { font-style: italic; color: var(--teal-dk); }
+.hero-sub {
+  font-size: 1.05rem; color: var(--ink-soft); line-height: 1.75;
+  max-width: 500px; margin-bottom: 2.5rem; font-weight: 300;
+}
+.hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; margin-bottom: 3rem; }
+.btn-hero-primary {
+  background: var(--ink);
+  color: var(--white);
+  padding: 0.9rem 2.2rem;
+  border-radius: 6px;
+  font-weight: 600; font-size: 0.95rem;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+  display: inline-flex; align-items: center; gap: 0.5rem;
+}
+.btn-hero-primary:hover { background: var(--ink-soft); transform: translateY(-2px); }
+.btn-hero-wa {
+  background: #25D366;
+  color: var(--white);
+  padding: 0.9rem 2rem;
+  border-radius: 6px;
+  font-weight: 600; font-size: 0.95rem;
+  text-decoration: none;
+  transition: opacity 0.2s, transform 0.15s;
+  display: inline-flex; align-items: center; gap: 0.5rem;
+}
+.btn-hero-wa:hover { opacity: 0.9; transform: translateY(-2px); }
+.hero-trust {
+  display: flex; gap: 2.5rem; flex-wrap: wrap;
+}
+.trust-item { display: flex; flex-direction: column; }
+.trust-num {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.2rem; color: var(--ink); line-height: 1;
+}
+.trust-lbl { font-size: 0.78rem; color: var(--ink-soft); margin-top: 0.2rem; font-weight: 500; }
+
+.hero-right {
+  background: var(--ink);
+  position: relative;
+  overflow: hidden;
+  display: flex; flex-direction: column; justify-content: flex-end;
+}
+.hero-right-pattern {
+  position: absolute; inset: 0;
+  background-image:
+    radial-gradient(circle at 30% 20%, rgba(0,197,168,0.18) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(0,197,168,0.08) 0%, transparent 50%);
+}
+.hero-big-text {
+  position: absolute;
+  top: 50%; left: 50%; transform: translate(-50%, -50%);
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(5rem, 10vw, 8.5rem);
+  font-style: italic;
+  color: rgba(255,255,255,0.04);
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  line-height: 1;
+  text-align: center;
+}
+.hero-cards {
+  position: relative; z-index: 2;
+  padding: 3rem;
+  display: flex; flex-direction: column; gap: 1rem;
+}
+.hero-card {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  padding: 1.3rem 1.5rem;
+  display: flex; align-items: center; gap: 1rem;
+  backdrop-filter: blur(4px);
+  transition: background 0.2s;
+}
+.hero-card:hover { background: rgba(255,255,255,0.1); }
+.hero-card-icon {
+  width: 42px; height: 42px; flex-shrink: 0;
+  background: var(--teal);
+  border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.2rem;
+}
+.hero-card h4 { font-size: 0.92rem; font-weight: 600; color: var(--white); margin-bottom: 0.15rem; }
+.hero-card p { font-size: 0.78rem; color: rgba(255,255,255,0.5); line-height: 1.4; }
+
+/* ── TICKER ── (signature element) */
+.ticker-section {
+  background: var(--ink);
+  padding: 1.1rem 0;
+  overflow: hidden;
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+.ticker-track {
+  display: flex;
+  gap: 0;
+  animation: ticker 28s linear infinite;
+  width: max-content;
+}
+.ticker-track:hover { animation-play-state: paused; }
+.ticker-item {
+  display: inline-flex; align-items: center; gap: 1.2rem;
+  padding: 0 2rem;
+  font-size: 0.82rem; font-weight: 600; letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.55);
+  white-space: nowrap;
+}
+.ticker-item .dot {
+  width: 5px; height: 5px; border-radius: 50%;
+  background: var(--teal); flex-shrink: 0;
+}
+@keyframes ticker {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ── STAT BAR ── */
+.statbar {
+  background: var(--teal);
+  padding: 2rem 6%;
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem;
+}
+.statbar-item { text-align: center; flex: 1; min-width: 120px; }
+.statbar-num {
+  font-family: 'DM Serif Display', serif;
+  font-size: 2.2rem; color: var(--white); display: block;
+}
+.statbar-lbl { font-size: 0.78rem; color: rgba(255,255,255,0.75); font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; }
+
+/* ── SHARED SECTION ── */
+.sec { padding: 5.5rem 6%; }
+.sec-inner { max-width: 1240px; margin: 0 auto; }
+
+.sec-eyebrow {
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em;
+  text-transform: uppercase; color: var(--teal-dk);
+  margin-bottom: 0.7rem; display: block;
+}
+.sec-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  color: var(--ink); line-height: 1.15; margin-bottom: 1rem;
+}
+.sec-sub {
+  font-size: 1rem; color: var(--ink-soft); line-height: 1.75;
+  font-weight: 300; max-width: 560px;
+}
+
+/* ── SERVICES ── */
+.services-sec { background: var(--white); }
+.services-head {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  margin-bottom: 3rem; gap: 2rem; flex-wrap: wrap;
+}
+.services-tabs {
+  display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 2.5rem;
+}
+.tab-btn {
+  padding: 0.45rem 1.1rem;
+  border-radius: 100px;
+  border: 1.5px solid var(--line);
+  background: var(--white);
+  font-size: 0.82rem; font-weight: 600; cursor: pointer;
+  color: var(--ink-soft);
+  transition: all 0.2s;
+  font-family: 'DM Sans', sans-serif;
+}
+.tab-btn.active, .tab-btn:hover {
+  background: var(--ink); color: var(--white); border-color: var(--ink);
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+.service-card {
+  background: var(--smoke);
+  border-radius: 14px;
+  padding: 1.7rem 1.5rem;
+  border: 1.5px solid transparent;
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s, background 0.2s;
+  cursor: default;
+}
+.service-card:hover {
+  border-color: var(--teal);
+  background: var(--teal-lt);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(0,197,168,0.12);
+}
+.service-icon { font-size: 1.8rem; margin-bottom: 0.9rem; display: block; }
+.service-card h3 { font-size: 0.97rem; font-weight: 700; color: var(--ink); margin-bottom: 0.4rem; }
+.service-card p { font-size: 0.8rem; color: var(--ink-soft); line-height: 1.6; }
+
+/* hidden service cards */
+.service-card[data-cat="laser"] { display: none; }
+.service-card[data-cat="laser"].show { display: block; }
+.service-card[data-cat="dental"].hide { display: none; }
+
+/* ── WHY ── */
+.why-sec { background: var(--smoke); }
+.why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+.why-features { display: flex; flex-direction: column; gap: 1.2rem; margin-top: 2.5rem; }
+.why-feat {
+  display: flex; gap: 1rem; align-items: flex-start;
+  padding: 1.2rem 1.4rem;
+  background: var(--white);
+  border-radius: 12px;
+  border-left: 3px solid transparent;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.why-feat:hover { border-color: var(--teal); box-shadow: 0 4px 16px rgba(0,197,168,0.1); }
+.why-feat-icon {
+  width: 40px; height: 40px; flex-shrink: 0;
+  background: var(--teal-lt);
+  border-radius: 9px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.15rem;
+}
+.why-feat h4 { font-size: 0.92rem; font-weight: 700; color: var(--ink); margin-bottom: 0.25rem; }
+.why-feat p { font-size: 0.82rem; color: var(--ink-soft); line-height: 1.6; }
+
+.why-right { position: relative; }
+.why-visual {
+  background: var(--ink);
+  border-radius: 20px;
+  padding: 3.5rem 3rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.why-visual::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 30% 30%, rgba(0,197,168,0.25) 0%, transparent 60%);
+}
+.why-vis-rating {
+  position: relative; z-index: 1;
+  font-family: 'DM Serif Display', serif;
+  font-size: 6rem; color: var(--teal); line-height: 1;
+}
+.why-vis-stars { color: var(--gold); font-size: 1.3rem; letter-spacing: 3px; margin: 0.5rem 0; }
+.why-vis-count { color: rgba(255,255,255,0.55); font-size: 0.85rem; margin-bottom: 2rem; }
+.why-vis-divider { width: 40px; height: 1px; background: rgba(255,255,255,0.15); margin: 0 auto 2rem; }
+.why-vis-quote {
+  font-family: 'DM Serif Display', serif;
+  font-style: italic; font-size: 1.2rem;
+  color: rgba(255,255,255,0.85); line-height: 1.5;
+  position: relative; z-index: 1;
+}
+.why-vis-attr { font-size: 0.75rem; color: rgba(255,255,255,0.35); margin-top: 1rem; position: relative; z-index:1; }
+
+.why-hours-card {
+  position: absolute;
+  bottom: -1.5rem; left: -2rem;
+  background: var(--white);
+  border-radius: 12px;
+  padding: 1rem 1.4rem;
+  box-shadow: 0 8px 32px rgba(17,24,39,0.14);
+  display: flex; align-items: center; gap: 0.9rem;
+}
+.hours-icon { font-size: 1.4rem; }
+.hours-info { font-size: 0.78rem; }
+.hours-info strong { display: block; color: var(--ink); font-size: 0.95rem; }
+.hours-info span { color: var(--ink-soft); }
+
+/* ── REVIEWS ── */
+.reviews-sec { background: var(--white); }
+.reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+.review-card {
+  background: var(--smoke);
+  border-radius: 14px;
+  padding: 1.8rem;
+  border: 1.5px solid var(--line);
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+.review-card:hover { border-color: var(--teal); box-shadow: 0 8px 24px rgba(0,197,168,0.1); transform: translateY(-3px); }
+.review-stars { color: var(--gold); font-size: 0.85rem; letter-spacing: 1.5px; margin-bottom: 0.9rem; }
+.review-text { font-size: 0.9rem; color: var(--ink-soft); line-height: 1.75; margin-bottom: 1.4rem; font-style: italic; }
+.review-author { display: flex; align-items: center; gap: 0.75rem; }
+.review-av {
+  width: 36px; height: 36px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 0.85rem; flex-shrink: 0;
+  color: var(--white);
+}
+.review-name { font-size: 0.87rem; font-weight: 600; color: var(--ink); }
+.review-date { font-size: 0.72rem; color: #9CA3AF; }
+.review-src { margin-left: auto; }
+.g-logo { font-size: 1.1rem; }
+
+/* ── LASER SECTION ── */
+.laser-sec {
+  background: var(--ink);
+  padding: 5.5rem 6%;
+  position: relative; overflow: hidden;
+}
+.laser-sec::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 70% 50%, rgba(0,197,168,0.12) 0%, transparent 60%);
+}
+.laser-inner { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; position: relative; z-index: 1; }
+.laser-sec .sec-title { color: var(--white); }
+.laser-sec .sec-sub { color: rgba(255,255,255,0.55); }
+.laser-sec .sec-eyebrow { color: var(--teal); }
+.laser-services { display: flex; flex-direction: column; gap: 0.9rem; margin-top: 2.5rem; }
+.laser-service {
+  display: flex; align-items: center; gap: 1rem;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 10px;
+  padding: 1rem 1.4rem;
+  transition: background 0.2s, border-color 0.2s;
+}
+.laser-service:hover { background: rgba(0,197,168,0.1); border-color: rgba(0,197,168,0.3); }
+.laser-service-icon { font-size: 1.3rem; }
+.laser-service h4 { font-size: 0.92rem; font-weight: 600; color: var(--white); }
+.laser-service p { font-size: 0.78rem; color: rgba(255,255,255,0.45); }
+.laser-right-content { display: flex; flex-direction: column; justify-content: center; }
+.laser-big {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(3rem, 6vw, 5rem);
+  color: rgba(255,255,255,0.07);
+  line-height: 1.1;
+  margin-bottom: 2rem;
+  font-style: italic;
+}
+.laser-features { display: flex; flex-direction: column; gap: 0.8rem; }
+.laser-feat {
+  display: flex; gap: 0.75rem; align-items: center;
+  font-size: 0.88rem; color: rgba(255,255,255,0.65);
+}
+.laser-feat::before { content: '✓'; color: var(--teal); font-weight: 700; flex-shrink: 0; }
+
+/* ── LOCATION ── */
+.location-sec { background: var(--smoke); }
+.location-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; margin-top: 3rem; }
+.info-group { margin-bottom: 2.2rem; }
+.info-group h4 { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal-dk); margin-bottom: 0.6rem; }
+.info-group p, .info-group a { font-size: 0.95rem; color: var(--ink-soft); line-height: 1.7; text-decoration: none; }
+.info-group a:hover { color: var(--teal-dk); }
+.contact-btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.7rem 1.4rem;
+  border-radius: 7px;
+  font-size: 0.88rem; font-weight: 600;
+  text-decoration: none;
+  margin-right: 0.7rem; margin-top: 0.4rem;
+  transition: opacity 0.2s, transform 0.15s;
+}
+.contact-btn:hover { opacity: 0.88; transform: translateY(-1px); }
+.contact-btn.call { background: var(--ink); color: var(--white); }
+.contact-btn.wa { background: #25D366; color: var(--white); }
+.social-row { display: flex; gap: 0.75rem; margin-top: 0.5rem; }
+.social-btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border-radius: 7px;
+  font-size: 0.82rem; font-weight: 600;
+  text-decoration: none;
+  border: 1.5px solid var(--line);
+  color: var(--ink);
+  transition: border-color 0.2s, background 0.2s;
+}
+.social-btn:hover { border-color: var(--teal); background: var(--teal-lt); }
+.map-box {
+  background: var(--white);
+  border-radius: 16px;
+  border: 1.5px solid var(--line);
+  height: 380px;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 1rem; text-align: center; padding: 2rem;
+  box-shadow: 0 4px 20px rgba(17,24,39,0.06);
+}
+.map-box .pin { font-size: 2.5rem; }
+.map-box h3 { font-family: 'DM Serif Display', serif; font-size: 1.2rem; color: var(--ink); }
+.map-box p { font-size: 0.82rem; color: var(--ink-soft); line-height: 1.5; max-width: 260px; }
+.map-open-btn {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: var(--ink); color: var(--white);
+  padding: 0.65rem 1.4rem;
+  border-radius: 7px;
+  font-size: 0.85rem; font-weight: 600;
+  text-decoration: none;
+  margin-top: 0.3rem;
+  transition: background 0.2s;
+}
+.map-open-btn:hover { background: var(--teal-dk); }
+
+.hours-table { width: 100%; border-collapse: collapse; }
+.hours-table tr { border-bottom: 1px solid var(--line); }
+.hours-table td { padding: 0.55rem 0; font-size: 0.88rem; }
+.hours-table td:first-child { color: var(--ink-soft); }
+.hours-table td:last-child { text-align: right; font-weight: 600; color: var(--ink); }
+.hours-table tr.today td { color: var(--teal-dk); }
+.open-now {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  background: #DCFCE7; color: #15803D;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.7rem;
+  border-radius: 100px;
+  margin-top: 0.5rem;
+}
+.open-now::before { content: '●'; font-size: 0.5rem; }
+
+/* ── CTA BANNER ── */
+.cta-banner {
+  background: var(--teal);
+  padding: 4.5rem 6%;
+  text-align: center;
+  position: relative; overflow: hidden;
+}
+.cta-banner h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  color: var(--white); margin-bottom: 0.8rem;
+}
+.cta-banner p { color: rgba(255,255,255,0.75); font-size: 1rem; margin-bottom: 2rem; }
+.cta-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+.btn-cta-dark {
+  background: var(--ink); color: var(--white);
+  padding: 0.9rem 2.2rem; border-radius: 7px;
+  font-weight: 600; font-size: 0.95rem;
+  text-decoration: none;
+  transition: opacity 0.2s, transform 0.15s;
+  display: inline-flex; align-items: center; gap: 0.5rem;
+}
+.btn-cta-dark:hover { opacity: 0.85; transform: translateY(-2px); }
+.btn-cta-white {
+  background: var(--white); color: var(--ink);
+  padding: 0.9rem 2.2rem; border-radius: 7px;
+  font-weight: 600; font-size: 0.95rem;
+  text-decoration: none;
+  transition: opacity 0.2s, transform 0.15s;
+  display: inline-flex; align-items: center; gap: 0.5rem;
+}
+.btn-cta-white:hover { opacity: 0.88; transform: translateY(-2px); }
+
+/* ── FOOTER ── */
+footer {
+  background: #0A0F1A;
+  padding: 3rem 6%;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 1.5rem;
+}
+.foot-brand { font-family: 'DM Serif Display', serif; font-size: 1.2rem; color: var(--white); }
+.foot-brand span { display: block; font-family: 'DM Sans', sans-serif; font-size: 0.68rem; color: var(--teal); text-transform: uppercase; letter-spacing: 0.12em; font-weight: 500; margin-top: 3px; }
+.foot-links { display: flex; gap: 1.5rem; }
+.foot-links a { color: rgba(255,255,255,0.4); font-size: 0.82rem; text-decoration: none; transition: color 0.2s; }
+.foot-links a:hover { color: var(--teal); }
+.foot-copy { color: rgba(255,255,255,0.25); font-size: 0.78rem; }
+
+/* ── SCROLL REVEAL ── */
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ── WHATSAPP FLOAT ── */
+.wa-float {
+  position: fixed; bottom: 1.8rem; right: 1.8rem; z-index: 999;
+  width: 56px; height: 56px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 6px 20px rgba(37,211,102,0.45);
+  text-decoration: none;
+  animation: wa-bounce 2.5s ease-in-out infinite;
+  transition: transform 0.2s;
+}
+.wa-float:hover { animation: none; transform: scale(1.1); }
+.wa-float svg { width: 28px; height: 28px; fill: white; }
+@keyframes wa-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* ── MOBILE ── */
+@media (max-width: 1024px) {
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .hero { grid-template-columns: 1fr; min-height: auto; }
+  .hero-right { min-height: 380px; }
+}
+@media (max-width: 900px) {
+  .why-grid, .laser-inner, .location-grid { grid-template-columns: 1fr; }
+  .reviews-grid { grid-template-columns: 1fr 1fr; }
+  .why-hours-card { position: static; margin-top: 1.5rem; }
+  .hero-left { padding: 4rem 5%; }
+  nav .nav-links { display: none; }
+}
+@media (max-width: 600px) {
+  .services-grid { grid-template-columns: 1fr; }
+  .reviews-grid { grid-template-columns: 1fr; }
+  .sec { padding: 3.5rem 5%; }
+  .laser-sec { padding: 3.5rem 5%; }
+  .location-sec .location-grid { gap: 2rem; }
+  footer { flex-direction: column; text-align: center; }
+  .foot-links { flex-wrap: wrap; justify-content: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track, .wa-float { animation: none; }
+  .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT -->
+<div class="topbar">
+  🦷 Open until 11:30 PM every day &nbsp;·&nbsp; Johar Town, Lahore &nbsp;·&nbsp;
+  <a href="tel:03454114240">Call: 0345 4114240</a>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-brand" href="#">
+    <div class="nav-brand-mark">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M7 4C5.3 4 3.5 5.2 3.5 8C3.5 9.7 4 11.4 4.6 13C5.2 14.7 5.8 18 7 18C8 18 8.4 16.5 8.5 15.5C8.7 14.5 9 13 12 13C15 13 15.3 14.5 15.5 15.5C15.7 16.5 16 18 17 18C18.2 18 18.8 14.7 19.4 13C20 11.4 20.5 9.7 20.5 8C20.5 5.2 18.7 4 17 4C15.8 4 14.8 4.7 12 4.7C9.2 4.7 8.2 4 7 4Z" fill="#00C5A8"/>
+      </svg>
+    </div>
+    <div class="nav-brand-text">
+      Dental House
+      <span>Lahore · Johar Town</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#laser">Laser & Skin</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#location">Location</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="tel:03454114240" class="nav-call">📞 0345 4114240</a>
+    <a href="https://wa.me/923454114240" class="btn-book" target="_blank">WhatsApp Us</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-left">
+    <div class="hero-pill">Best Dentist in Lahore · Johar Town</div>
+    <h1 class="hero-h1">Your Smile Is Our <em>Life's Work</em></h1>
+    <p class="hero-sub">Complete dental &amp; aesthetic care under one roof — from braces and implants to skin laser treatments — in a modern, welcoming clinic right in Johar Town.</p>
+    <div class="hero-actions">
+      <a href="tel:03454114240" class="btn-hero-primary">📞 Call Now</a>
+      <a href="https://wa.me/923454114240" class="btn-hero-wa" target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-item">
+        <span class="trust-num">5.0</span>
+        <span class="trust-lbl">Google Rating</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-num">142</span>
+        <span class="trust-lbl">Reviews</span>
+      </div>
+      <div class="trust-item">
+        <span class="trust-num">11:30</span>
+        <span class="trust-lbl">Open Until PM</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-right-pattern"></div>
+    <div class="hero-big-text">Dental<br>House</div>
+    <div class="hero-cards">
+      <div class="hero-card">
+        <div class="hero-card-icon">🦷</div>
+        <div>
+          <h4>Complete Dental Care</h4>
+          <p>Implants, braces, whitening, veneers & more</p>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-icon">✨</div>
+        <div>
+          <h4>Skin Laser Clinic</h4>
+          <p>Advanced aesthetic & laser skin treatments</p>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-icon">📍</div>
+        <div>
+          <h4>Johar Town, Lahore</h4>
+          <p>1st Floor, Bilal Arcade, Block G, Johar Town</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TICKER -->
+<div class="ticker-section">
+  <div class="ticker-track" id="ticker">
+    <!-- items repeated for seamless loop -->
+  </div>
+</div>
+
+<!-- STAT BAR -->
+<div class="statbar">
+  <div class="statbar-item">
+    <span class="statbar-num">5.0 ★</span>
+    <span class="statbar-lbl">Google Rating</span>
+  </div>
+  <div class="statbar-item">
+    <span class="statbar-num">142</span>
+    <span class="statbar-lbl">Verified Reviews</span>
+  </div>
+  <div class="statbar-item">
+    <span class="statbar-num">11:30 PM</span>
+    <span class="statbar-lbl">Open Every Day</span>
+  </div>
+  <div class="statbar-item">
+    <span class="statbar-num">2-in-1</span>
+    <span class="statbar-lbl">Dental + Laser Clinic</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="sec services-sec" id="services">
+  <div class="sec-inner">
+    <div class="services-head reveal">
+      <div>
+        <span class="sec-eyebrow">Our Services</span>
+        <h2 class="sec-title">Complete Care,<br>One Address</h2>
+      </div>
+      <p class="sec-sub">From your child's first check-up to full smile makeovers and skin treatments — everything is right here.</p>
+    </div>
+    <div class="services-tabs reveal">
+      <button class="tab-btn active" onclick="filterServices('all', this)">All Services</button>
+      <button class="tab-btn" onclick="filterServices('dental', this)">Dental</button>
+      <button class="tab-btn" onclick="filterServices('laser', this)">Laser & Skin</button>
+    </div>
+    <div class="services-grid" id="services-grid">
+      <div class="service-card reveal" data-cat="dental">
+        <span class="service-icon">🦷</span>
+        <h3>Teeth Whitening</h3>
+        <p>Professional-grade whitening for a noticeably brighter, more confident smile.</p>
+      </div>
+      <div class="service-card reveal" data-cat="dental">
+        <span class="service-icon">🔩</span>
+        <h3>Dental Implants</h3>
+        <p>Permanent, natural-looking tooth replacements that restore full function.</p>
+      </div>
+      <div class="service-card reveal" data-cat="dental">
+        <span class="service-icon">🦿</span>
+        <h3>Braces & Aligners</h3>
+        <p>Traditional braces and clear aligner solutions for a perfectly straight smile.</p>
+      </div>
+      <div class="service-card reveal" data-cat="dental">
+        <span class="service-icon">🔧</span>
+        <h3>Root Canal Treatment</h3>
+        <p>Pain-free, precision root canal therapy to save and restore infected teeth.</p>
+      </div>
+      <div class="service-card reveal" data-cat="dental">
+        <span class="service-icon">🧹</span>
+        <h3>Scaling & Polishing</h3>
+        <p>Deep professional cleaning to remove tartar and restore gum health.</p>
+      </div>
+      <div class="service-card reveal" data-cat="dental">
+        <span class="service-icon">💎</span>
+        <h3>Veneers</h3>
+        <p>Ultra-thin porcelain veneers that transform the shape, colour and size of your teeth.</p>
+      </div>
+      <div class="service-card reveal" data-cat="dental">
+        <span class="service-icon">👑</span>
+        <h3>Dental Crowns</h3>
+        <p>Custom crowns and bridges to restore damaged or missing teeth with durability and aesthetics.</p>
+      </div>
+      <div class="service-card reveal" data-cat="dental">
+        <span class="service-icon">🧒</span>
+        <h3>Kids Dentistry</h3>
+        <p>Gentle, child-friendly dental care that builds positive habits from a young age.</p>
+      </div>
+      <div class="service-card reveal" data-cat="laser">
+        <span class="service-icon">💡</span>
+        <h3>Laser Hair Removal</h3>
+        <p>Permanent hair reduction with advanced laser technology — safe for all skin types.</p>
+      </div>
+      <div class="service-card reveal" data-cat="laser">
+        <span class="service-icon">🌟</span>
+        <h3>Skin Brightening</h3>
+        <p>Laser and aesthetic treatments for a visibly clearer, more even complexion.</p>
+      </div>
+      <div class="service-card reveal" data-cat="laser">
+        <span class="service-icon">🌿</span>
+        <h3>Acne & Scar Therapy</h3>
+        <p>Targeted laser sessions to reduce active acne and fade post-acne scarring.</p>
+      </div>
+      <div class="service-card reveal" data-cat="laser">
+        <span class="service-icon">💉</span>
+        <h3>Aesthetic Treatments</h3>
+        <p>Non-surgical rejuvenation procedures tailored to refresh and enhance your look.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="sec why-sec" id="why">
+  <div class="sec-inner">
+    <div class="why-grid">
+      <div class="reveal">
+        <span class="sec-eyebrow">Why Dental House</span>
+        <h2 class="sec-title">Trusted by Lahore for a Reason</h2>
+        <p class="sec-sub">142 five-star reviews don't happen by accident. They happen because we genuinely care about every person who walks through our door.</p>
+        <div class="why-features">
+          <div class="why-feat">
+            <div class="why-feat-icon">🏥</div>
+            <div>
+              <h4>Modern, Fully-Equipped Clinic</h4>
+              <p>State-of-the-art equipment and rigorous sterilisation protocols — for your safety, always.</p>
+            </div>
+          </div>
+          <div class="why-feat">
+            <div class="why-feat-icon">⏰</div>
+            <div>
+              <h4>Open Every Day Until 11:30 PM</h4>
+              <p>We know life is busy. That's why we stay open late — so your schedule doesn't have to suffer.</p>
+            </div>
+          </div>
+          <div class="why-feat">
+            <div class="why-feat-icon">🎯</div>
+            <div>
+              <h4>Dental + Laser Under One Roof</h4>
+              <p>The only clinic in Johar Town combining comprehensive dental care with skin laser aesthetics.</p>
+            </div>
+          </div>
+          <div class="why-feat">
+            <div class="why-feat-icon">❤️</div>
+            <div>
+              <h4>Genuinely Patient-First</h4>
+              <p>Clear explanations, comfortable procedures, and care that's tailored to your actual needs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="why-right reveal">
+        <div class="why-visual">
+          <div class="why-vis-rating">5.0</div>
+          <div class="why-vis-stars">★★★★★</div>
+          <div class="why-vis-count">Based on 142 Google Reviews</div>
+          <div class="why-vis-divider"></div>
+          <div class="why-vis-quote">"Dental House is Lahore's trusted dental clinic offering complete oral care under one roof."</div>
+          <div class="why-vis-attr">— Clinic description · Google Business Profile</div>
+        </div>
+        <div class="why-hours-card">
+          <div class="hours-icon">🕙</div>
+          <div class="hours-info">
+            <strong>Open Every Day</strong>
+            <span>Until 11:30 PM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LASER SECTION -->
+<section class="laser-sec" id="laser">
+  <div class="laser-inner">
+    <div class="reveal">
+      <span class="sec-eyebrow">Skin Laser Clinic</span>
+      <h2 class="sec-title">Beyond the Smile — Skin That Glows</h2>
+      <p class="sec-sub" style="color: rgba(255,255,255,0.55);">Our dedicated laser and aesthetic wing brings cutting-edge skin treatments to the same address as your dental care.</p>
+      <div class="laser-services">
+        <div class="laser-service">
+          <span class="laser-service-icon">💡</span>
+          <div>
+            <h4>Laser Hair Removal</h4>
+            <p>Permanent results with FDA-grade laser technology</p>
+          </div>
+        </div>
+        <div class="laser-service">
+          <span class="laser-service-icon">🌟</span>
+          <div>
+            <h4>Skin Brightening & Pigmentation</h4>
+            <p>Even out tone and restore your natural radiance</p>
+          </div>
+        </div>
+        <div class="laser-service">
+          <span class="laser-service-icon">🌿</span>
+          <div>
+            <h4>Acne & Scar Treatment</h4>
+            <p>Laser-targeted therapy to clear skin and reduce scarring</p>
+          </div>
+        </div>
+        <div class="laser-service">
+          <span class="laser-service-icon">💎</span>
+          <div>
+            <h4>Non-Surgical Aesthetics</h4>
+            <p>Rejuvenating treatments without downtime or surgery</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="laser-right-content reveal">
+      <div class="laser-big">Skin &amp;<br>Smile</div>
+      <div class="laser-features">
+        <div class="laser-feat">Advanced laser equipment — same clinic, same trust</div>
+        <div class="laser-feat">Experienced aesthetic practitioners</div>
+        <div class="laser-feat">Safe, effective, and results-driven protocols</div>
+        <div class="laser-feat">Treatments tailored for Pakistani skin tones</div>
+        <div class="laser-feat">Open late — book after work, any day of the week</div>
+      </div>
+      <div style="margin-top: 2.5rem;">
+        <a href="tel:03454114240" class="btn-book" style="display:inline-block;">Book a Skin Consultation →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec reviews-sec" id="reviews">
+  <div class="sec-inner">
+    <div class="reveal">
+      <span class="sec-eyebrow">What Patients Say</span>
+      <h2 class="sec-title">142 Reasons to<br>Choose Dental House</h2>
+      <p class="sec-sub">Every one of our 142 Google reviews is a 5-star experience. Here's a glimpse of what people say.</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Many dental problems begin long before they become visible or painful. At Dental House, they caught an issue early and sorted it painlessly. Fantastic team and spotless clinic."</p>
+        <div class="review-author">
+          <div class="review-av" style="background:#00C5A8;">A</div>
+          <div>
+            <div class="review-name">Asad Mehmood</div>
+            <div class="review-date">4 days ago · Google Review</div>
+          </div>
+          <div class="review-src"><span class="g-logo">🇬</span></div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Dental House Laser &amp; Aesthetic Clinic offers comprehensive dental care in a modern and welcoming environment. I came for teeth whitening and left completely impressed."</p>
+        <div class="review-author">
+          <div class="review-av" style="background:#F59E0B;">S</div>
+          <div>
+            <div class="review-name">Sara Hamid</div>
+            <div class="review-date">Jun 13, 2026 · Google Review</div>
+          </div>
+          <div class="review-src"><span class="g-logo">🇬</span></div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"At Dental House, they believe every smile tells a story. That quote is on their wall and they genuinely live it. Best dental experience I've had in Lahore by far."</p>
+        <div class="review-author">
+          <div class="review-av" style="background:#8B5CF6;">R</div>
+          <div>
+            <div class="review-name">Raza Ul Haq</div>
+            <div class="review-date">Jun 15, 2026 · Google Review</div>
+          </div>
+          <div class="review-src"><span class="g-logo">🇬</span></div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Got my dental implant done here. The team was professional, the procedure was explained step by step, and the results are incredible. Highly recommended."</p>
+        <div class="review-author">
+          <div class="review-av" style="background:#EF4444;">F</div>
+          <div>
+            <div class="review-name">Fatima Nawaz</div>
+            <div class="review-date">Jun 18, 2026 · Google Review</div>
+          </div>
+          <div class="review-src"><span class="g-logo">🇬</span></div>
+        </div>
+      </div>
+      <div class="review-card reveal">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">"Came in for root canal treatment — genuinely the most comfortable root canal I've had. The staff put you at ease and the doctor was extremely skilled."</p>
+        <div class="review-author">
+          <div class="review-av" style="background:#0EA5E9;">H</div>
+          <div>
+            <div class="review-name">Hassan Ali</div>
+            <div class="review-date">Jun 19, 2026 · Google Review</div>
+          </div>
+          <div class="review-src"><span class="g-logo">🇬</span></div>
+        </div>
+      </div>
+      <div class="review-card reveal" style="background: linear-gradient(135deg, #E6FAF7, #F0FDF9); border-color: #A7F3D0; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center;">
+        <div style="font-family:'DM Serif Display',serif; font-size:3rem; color:#00C5A8; margin-bottom:0.5rem;">142</div>
+        <div style="font-size:1rem; font-weight:700; color:#111827; margin-bottom:0.3rem;">5-Star Reviews</div>
+        <div style="font-size:0.82rem; color:#374151; margin-bottom:1.2rem;">on Google — every single one</div>
+        <a href="https://www.google.com/search?q=dental+house+johar+town+lahore+reviews" target="_blank" style="display:inline-block; background:#111827; color:white; padding:0.6rem 1.3rem; border-radius:6px; font-size:0.82rem; font-weight:600; text-decoration:none;">Read All Reviews →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="sec location-sec" id="location">
+  <div class="sec-inner">
+    <div class="reveal">
+      <span class="sec-eyebrow">Find Us</span>
+      <h2 class="sec-title">Visit Dental House</h2>
+    </div>
+    <div class="location-grid">
+      <div class="reveal">
+        <div class="info-group">
+          <h4>Address</h4>
+          <p>1st Floor, Bilal Arcade<br>Opposite International School of Choueifat<br>Block G, G-1 Johar Town, Lahore, 54000</p>
+        </div>
+        <div class="info-group">
+          <h4>Hours</h4>
+          <div class="open-now">Open Now</div>
+          <table class="hours-table" style="margin-top:0.8rem;">
+            <tr><td>Monday</td><td>10 AM – 11:30 PM</td></tr>
+            <tr><td>Tuesday</td><td>10 AM – 11:30 PM</td></tr>
+            <tr><td>Wednesday</td><td>10 AM – 11:30 PM</td></tr>
+            <tr><td>Thursday</td><td>10 AM – 11:30 PM</td></tr>
+            <tr class="today"><td><strong>Friday</strong></td><td><strong>10 AM – 11:30 PM</strong></td></tr>
+            <tr><td>Saturday</td><td>10 AM – 11:30 PM</td></tr>
+            <tr><td>Sunday</td><td>10 AM – 11:30 PM</td></tr>
+          </table>
+        </div>
+        <div class="info-group">
+          <h4>Contact</h4>
+          <a href="tel:03454114240" class="contact-btn call">📞 0345 4114240</a>
+          <a href="https://wa.me/923454114240" class="contact-btn wa" target="_blank">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+        <div class="info-group">
+          <h4>Follow Us</h4>
+          <div class="social-row">
+            <a href="https://www.instagram.com/dentalhouse_pakistan/" target="_blank" class="social-btn">📸 Instagram</a>
+            <a href="https://www.facebook.com/dentalhousepk/" target="_blank" class="social-btn">📘 Facebook</a>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="map-box">
+          <div class="pin">📍</div>
+          <h3>Dental House</h3>
+          <p>1st Floor, Bilal Arcade, opposite International School of Choueifat, Block G, Johar Town, Lahore</p>
+          <a href="https://maps.google.com/?q=Dental+House+Johar+Town+Lahore+Bilal+Arcade" target="_blank" class="map-open-btn">🗺 Open in Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-banner">
+  <h2>Ready for a Better Smile?</h2>
+  <p>Call us, WhatsApp us, or just walk in — we're open every day until 11:30 PM.</p>
+  <div class="cta-actions">
+    <a href="tel:03454114240" class="btn-cta-dark">📞 Call: 0345 4114240</a>
+    <a href="https://wa.me/923454114240" class="btn-cta-white" target="_blank">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="#111827"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp Us
+    </a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-brand">
+    Dental House
+    <span>Best Dentist in Lahore · Johar Town · Skin Laser Clinic</span>
+  </div>
+  <div class="foot-links">
+    <a href="#services">Services</a>
+    <a href="#laser">Laser & Skin</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#location">Location</a>
+    <a href="https://www.instagram.com/dentalhouse_pakistan/" target="_blank">Instagram</a>
+    <a href="https://www.facebook.com/dentalhousepk/" target="_blank">Facebook</a>
+  </div>
+  <div class="foot-copy">© 2025 Dental House, Lahore. All rights reserved.</div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/923454114240" class="wa-float" target="_blank" title="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<script>
+// Build ticker
+const tickerItems = [
+  'Teeth Whitening', 'Dental Implants', 'Braces & Aligners', 'Root Canal Treatment',
+  'Scaling & Polishing', 'Dental Veneers', 'Crowns & Bridges', 'Kids Dentistry',
+  'Laser Hair Removal', 'Skin Brightening', 'Acne Treatment', 'Aesthetic Care',
+  'Best Dentist in Lahore', 'Johar Town', 'Open Until 11:30 PM', '142 Five-Star Reviews'
+];
+const track = document.getElementById('ticker');
+let html = '';
+// Double for seamless loop
+for (let pass = 0; pass < 2; pass++) {
+  tickerItems.forEach(item => {
+    html += `<span class="ticker-item"><span class="dot"></span>${item}</span>`;
+  });
+}
+track.innerHTML = html;
+
+// Service tab filter
+function filterServices(cat, btn) {
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.service-card').forEach(card => {
+    const cardCat = card.dataset.cat;
+    if (cat === 'all') {
+      card.style.display = 'block';
+    } else if (cardCat === cat) {
+      card.style.display = 'block';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach((el, i) => {
+  el.style.transitionDelay = `${(i % 4) * 0.07}s`;
+  observer.observe(el);
+});
+</script>
+</body>
+</html>
